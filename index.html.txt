@@ -841,7 +841,7 @@
           <button class="menu-toggle" onclick="toggleMobileSidebar()">
             <i class="fa-solid fa-bars"></i>
           </button>
-          <div style="font-weight:700; color:var(--primary-dark);" id="topbarSchoolTitle">Sistem CBT Sekolah</div>
+          <div style="font-weight:700; color:var(--primary-dark);" id="topbarSchoolTitle">Sistem CBT Madrasah</div>
         </div>
         <div class="topbar-user">
           <span class="user-badge" id="topbarTeacherName"><i class="fa-solid fa-user-shield"></i> Administrator</span>
@@ -858,7 +858,7 @@
           <div class="page-header">
             <div class="page-title">
               <h1>Dashboard Eksekutif CBT</h1>
-              <p>Ringkasan data master, bank soal, dan aktivitas pelaksanaan ujian sekolah.</p>
+              <p>Ringkasan data master, bank soal, dan aktivitas pelaksanaan ujian madrasah.</p>
             </div>
             <div style="display:flex; gap:10px;">
               <button class="btn btn-primary" onclick="switchTeacherTab('tabWordImport')">
@@ -918,7 +918,7 @@
           </div>
         </section>
 
-        <!-- ==================== TAB 2: IDENTITAS SEKOLAH ==================== -->
+        <!-- ==================== TAB 2: IDENTITAS MADRASAH ==================== -->
         <section id="tabSettings" class="teacher-tab hidden">
           <div class="page-header">
             <div class="page-title">
@@ -946,7 +946,7 @@
                   </select>
                 </div>
                 <div class="form-group">
-                  <label>Zona Waktu Sekolah *</label>
+                  <label>Zona Waktu Madrasah *</label>
                   <select id="setTimezone" class="form-control">
                     <option value="WIB">WIB (Asia/Jakarta - UTC+7)</option>
                     <option value="WITA">WITA (Asia/Makassar - UTC+8)</option>
@@ -954,7 +954,7 @@
                   </select>
                 </div>
                 <div class="form-group">
-                  <label>Nama Kepala Sekolah *</label>
+                  <label>Nama Kepala Madrasah *</label>
                   <input type="text" id="setPrincipalName" class="form-control" required>
                 </div>
                 <div class="form-group">
@@ -962,7 +962,7 @@
                   <input type="text" id="setPrincipalNip" class="form-control">
                 </div>
                 <div class="form-group">
-                  <label>URL Logo Sekolah (atau Upload File di Bawah)</label>
+                  <label>URL Logo Madrasah (atau Upload File di Bawah)</label>
                   <input type="text" id="setSchoolLogoUrl" class="form-control">
                 </div>
               </div>
@@ -976,7 +976,7 @@
               </div>
               <div style="margin-top:16px;">
                 <button type="submit" class="btn btn-primary">
-                  <i class="fa-solid fa-floppy-disk"></i> Simpan Identitas Sekolah
+                  <i class="fa-solid fa-floppy-disk"></i> Simpan Identitas Madrasah
                 </button>
               </div>
             </form>
@@ -1873,7 +1873,7 @@
 
     /* ================= KONFIGURASI SUPABASE (WAJIB DIISI) ================= */
     const SUPABASE_CONFIG = {
-      URL: 'https://YOUR_PROJECT_ID.supabase.co',
+      URL: 'https://hijbmdgmavhjvjxiwhoy.supabase.co',
       ANON_KEY: 'sb_publishable_67_UHEtMqdfxpGj1tSA9Sg_THxXfCU0',
       BUCKET: 'cbt-assets'
     };
